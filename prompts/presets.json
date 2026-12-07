@@ -1,0 +1,38 @@
+{
+  "brand": "Happy Wan AI",
+  "homepage": "https://happy-wan.cc/",
+  "engines": "Transparent routing across HappyHorse 1.0 and Wan 2.7 keyframe engines",
+  "verified_specs": [
+    "One-click image-to-video presets library for rapid social and product clips",
+    "First-frame and last-frame keyframe control via Wan 2.7",
+    "1080p MP4 export with synchronized native audio",
+    "Dual AI Video and AI Image workspace with transparent credit pricing from $20/mo",
+    "Zero local GPU required; runs directly in desktop or mobile browser"
+  ],
+  "sample_prompts": [
+    {
+      "name": "Cinematic Push-In",
+      "mode": "text-to-video",
+      "resolution": "1080p",
+      "duration_sec": 6,
+      "audio": true,
+      "prompt": "Slow dolly-in across a sunlit coastal studio desk, gentle ocean breeze moving linen curtains, crisp ambient waves and soft room tone, natural 35mm film color"
+    },
+    {
+      "name": "Product Still Animation",
+      "mode": "image-to-video",
+      "resolution": "1080p",
+      "duration_sec": 5,
+      "audio": true,
+      "prompt": "Subtle orbital camera glide around the hero subject, soft studio rim light reflections, crisp minimal mechanical ambience, smooth steady motion"
+    },
+    {
+      "name": "Keyframe Transition",
+      "mode": "first-last-frame",
+      "resolution": "1080p",
+      "duration_sec": 8,
+      "audio": true,
+      "prompt": "Smooth unbroken transition from dusk city rooftop to illuminated night skyline, gradual warm tungsten glow, subtle urban wind soundscape"
+    }
+  ]
+}
